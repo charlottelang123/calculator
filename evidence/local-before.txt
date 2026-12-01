@@ -1,0 +1,56 @@
+============================= test session starts ==============================
+platform linux -- Python 3.12.3, pytest-9.1.1, pluggy-1.6.0 -- /opt/python-venv/sccm-4910/bin/python3
+cachedir: .pytest_cache
+rootdir: /home/langlece/h-drive/calculator
+collecting ... collected 10 items
+
+test_batch_calculator.py::test_UNKNOWN_OPERATOR FAILED                   [ 10%]
+test_batch_calculator.py::test_INVALID_NUMBER FAILED                     [ 20%]
+test_batch_calculator.py::test_DIVISION_BY_ZERO FAILED                   [ 30%]
+test_batch_calculator.py::test_OK_INPUT FAILED                           [ 40%]
+test_calculator.py::test_add PASSED                                      [ 50%]
+test_calculator.py::test_divide PASSED                                   [ 60%]
+test_calculator.py::test_multiply PASSED                                 [ 70%]
+test_calculator.py::test_subtract PASSED                                 [ 80%]
+test_calculator.py::test_CircleArea PASSED                               [ 90%]
+test_calculator.py::test_divide_uneven PASSED                            [100%]
+
+=================================== FAILURES ===================================
+____________________________ test_UNKNOWN_OPERATOR _____________________________
+
+    def test_UNKNOWN_OPERATOR():
+>       assert process_calculation(".", 2.0, 4.0) == ("ERROR", "", "UNKNOWN_OPERATOR")
+E       AssertionError: assert None == ('ERROR', '', 'UNKNOWN_OPERATOR')
+E        +  where None = process_calculation('.', 2.0, 4.0)
+
+test_batch_calculator.py:4: AssertionError
+_____________________________ test_INVALID_NUMBER ______________________________
+
+    def test_INVALID_NUMBER():
+>       assert process_calculation("*", "A", 6.0) == ("ERROR", "", "INVALID_NUMBER")
+E       AssertionError: assert None == ('ERROR', '', 'INVALID_NUMBER')
+E        +  where None = process_calculation('*', 'A', 6.0)
+
+test_batch_calculator.py:7: AssertionError
+____________________________ test_DIVISION_BY_ZERO _____________________________
+
+    def test_DIVISION_BY_ZERO():
+>       assert process_calculation("/", 4.0, 0.0) == ("ERROR", "", "DIVISION_BY_ZERO")
+E       AssertionError: assert None == ('ERROR', '', 'DIVISION_BY_ZERO')
+E        +  where None = process_calculation('/', 4.0, 0.0)
+
+test_batch_calculator.py:10: AssertionError
+________________________________ test_OK_INPUT _________________________________
+
+    def test_OK_INPUT():
+>       assert process_calculation("/", 6.0, 4.0) == ("OK", 1.5, "")
+E       AssertionError: assert None == ('OK', 1.5, '')
+E        +  where None = process_calculation('/', 6.0, 4.0)
+
+test_batch_calculator.py:13: AssertionError
+=========================== short test summary info ============================
+FAILED test_batch_calculator.py::test_UNKNOWN_OPERATOR - AssertionError: asse...
+FAILED test_batch_calculator.py::test_INVALID_NUMBER - AssertionError: assert...
+FAILED test_batch_calculator.py::test_DIVISION_BY_ZERO - AssertionError: asse...
+FAILED test_batch_calculator.py::test_OK_INPUT - AssertionError: assert None ...
+========================= 4 failed, 6 passed in 0.06s ==========================
