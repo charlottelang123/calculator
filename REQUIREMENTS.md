@@ -6,6 +6,7 @@
 4. Must be able to do all multiplication.
 5. Must be able to do all division.
 6. Must display a result.
+7. Must reject incorrect input.
 
 Examples:
 

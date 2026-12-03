@@ -16,21 +16,24 @@ submit the final CI run as a separate PDF or screenshot.
 
 ## 1. Starting point and Git review
 
-- Starting commit: [hash before coursework changes]
-- Reused lab files, tests and examples: [identify and acknowledge]
-- Feature branch and PR: [name, URL and saved PR file in evidence/]
-- Self-review: [what you checked in the diff and the outcome]
+- Starting commit: [939e0ae0261193250fa507f92d6a5885fbd0cc17]
+- Reused lab files, tests and examples: [calculator.py, test_calculator, check.sh
+created in labs with help, batch_calculator, batch_runner imported through 
+student_pack]
+- Feature branch and PR: [feature branch: coursework, PR pending]
+- Self-review: [pending step 4]
 
 ## 2. Test failure, diagnosis and fix
 
 Plan this before fixing the chosen missing requirement or defect. An initially
 missing feature is acceptable; retain the test in the final suite.
 
-- Requirement and retained test: [R number, test file/function]
-- Expected result and actual failure: [your explanation]
-- Before/fix commits: [hashes]
-- Failing/passing local runs: [commands, outcomes and saved log paths]
-- Failing/passing CI runs: [URLs, matching commit hashes and saved files in evidence/]
+- Requirement and retained test: [R7, test file/function]
+- Expected result and actual failure: [expected result all tests passed, Ok 
+input failed]
+- Before/fix commits: [33bbbc3bcd4006af2d22747add42ae62a7c38e1c]
+- Failing/passing CI runs: [https://github.com/charlottelang123/calculator/actions/runs/45854485474/job/140029180535
+, 33bbbc3bcd4006af2d22747add42ae62a7c38e1c]
 - CI diagnosis: [event, runner, job, failed step and useful log message]
 - Cause and implementation fix: [explain what changed and why]
 
